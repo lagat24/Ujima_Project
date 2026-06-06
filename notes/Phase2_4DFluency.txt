@@ -1,0 +1,70 @@
+4D FLUENCY BLUEPRINT
+
+DELEGATION
+
+Human Tasks
+
+- Final loan approval above KES 50,000
+- Cultural judgement
+- Appeals and disputes
+
+AI Tasks
+
+- Financial literacy support
+- Loan screening
+- Risk flag detection
+
+Collaborative Tasks
+
+- Financial education content
+- Loan preparation guidance
+- Member communication
+
+
+
+
+DESCRIPTION
+
+Product
+
+Create a 3-sentence SMS explaining loan eligibility.
+
+Process
+
+Use harvest-cycle income patterns when reasoning.
+
+Performance
+
+Use a supportive and respectful tone.
+
+
+
+DISCERNMENT
+
+Output Check 1
+
+Is occupation classified correctly?
+
+Output Check 2
+
+Did the AI consider seasonal income?
+
+Output Check 3
+
+Does the response maintain member dignity?
+
+
+
+DILIGENCE
+
+Creation
+
+Document possible bias sources.
+
+Transparency
+
+Inform members how data is used.
+
+Deployment
+
+Verify calculations before release.

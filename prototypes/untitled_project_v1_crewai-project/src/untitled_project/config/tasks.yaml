@@ -1,0 +1,29 @@
+---
+financial_literacy_assessment:
+  description: 'Review member information and identify financial literacy needs, savings
+    opportunities, and signs of financial stress. Analyze the provided member data:
+    {member_data} and additional notes: {additional_notes}'
+  expected_output: 'Financial literacy summary and financial stress indicators based
+    on member information: {member_name}'
+  agent: financial_literacy_coach
+loan_triage_assessment:
+  description: 'Conduct technical financial analysis for {member_name}''s loan application.
+    Calculate debt-to-income ratios, payment capacity, analyze income patterns, and
+    identify risk factors. Focus on numbers and calculations only - do not make approval/denial
+    recommendations. Consider loan details: {loan_details}'
+  expected_output: 'Technical analysis report with calculations: debt-to-income ratio,
+    monthly payment capacity, seasonal income risks, savings analysis, and risk factors
+    for {member_name} - NO final recommendation, just the data'
+  agent: loan_triage_officer
+  context:
+  - financial_literacy_assessment
+human_officer_briefing:
+  description: Create an executive summary briefing for the human loan officer to
+    review {member_name}'s application. Consolidate all analysis into clear action
+    items and recommendations.
+  expected_output: 'Concise 1-page executive briefing with: applicant overview, key
+    risk flags, final recommendation (approve/deny/conditional), and specific action
+    items for human officer review of {member_name}'
+  agent: human_in_loop_coordinator
+  context:
+  - loan_triage_assessment

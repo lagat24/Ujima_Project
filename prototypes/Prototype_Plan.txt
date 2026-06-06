@@ -1,0 +1,92 @@
+UJIMA AI PROTOTYPE PLAN
+
+Platform:
+CrewAI Studio (No-Code)
+
+Agents:
+
+1. Scout Agent
+   Role:
+   Financial Literacy Coach
+
+Responsibilities:
+
+* Financial education
+* Savings guidance
+* Harvest planning reminders
+
+Restrictions:
+
+* Cannot approve loans
+* Cannot deny loans
+* Cannot recommend loan products
+
+---
+
+2. Guardian Agent
+   Role:
+   Loan Triage Officer
+
+Responsibilities:
+
+* Initial loan screening
+* Income analysis
+* Repayment capacity analysis
+* Risk identification
+
+Restrictions:
+
+* Cannot make final decisions above KES 15,000
+* Must escalate specified cases
+
+---
+
+3. Hunter Agent
+   Role:
+   Human-in-the-Loop Coordinator
+
+Responsibilities:
+
+* Prepare officer briefing packets
+* Escalate applications
+* Match applications to officers
+
+Restrictions:
+
+* Cannot approve loans
+* Cannot deny loans
+
+---
+
+Workflow
+
+Member Request
+↓
+Scout Agent
+↓
+Guardian Agent
+↓
+Hunter Agent
+↓
+Human Loan Officer
+
+---
+
+Escalation Triggers
+
+* Loan amount > KES 15,000
+* Debt collector mentioned
+* Loan shark mentioned
+* More than 2 children under 5
+* Missing financial data
+
+---
+
+Human Oversight
+
+Required for:
+
+* Loans above KES 50,000
+* Appeals
+* Special hardship cases
+* Bias review cases

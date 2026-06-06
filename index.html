@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujima AI | Ethical SACCO Lending Assistant</title>
+    
+    <!-- ==================== CSS STYLES ==================== -->
+    <style>
+        /* --- CSS Variables & Reset --- */
+        :root {
+            --primary-green: #2E7D32;
+            --dark-green: #1B5E20;
+            --accent-gold: #F9A825;
+            --bg-light: #F4F6F8;
+            --text-dark: #263238;
+            --text-light: #546E7A;
+            --white: #FFFFFF;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            --radius: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* --- Navigation --- */
+        header {
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo span {
+            color: var(--accent-gold);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-green);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(135deg, var(--dark-green) 0%, var(--primary-green) 100%);
+            color: var(--white);
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem auto;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-gold);
+            color: var(--text-dark);
+            padding: 0.8rem 2rem;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        /* --- Sections General --- */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--dark-green);
+            margin-bottom: 3rem;
+        }
+
+        /* --- Agents Grid --- */
+        .agents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .agent-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border-top: 4px solid var(--primary-green);
+            transition: transform 0.3s;
+        }
+
+        .agent-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .agent-card h3 {
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+
+        .agent-role {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .agent-card ul {
+            list-style-type: none;
+            margin-top: 1rem;
+        }
+
+        .agent-card li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .agent-card li.can::before {
+            content: "✓";
+            color: var(--primary-green);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .agent-card li.cannot::before {
+            content: "✕";
+            color: #d32f2f;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        /* --- Workflow Section --- */
+        .workflow-container {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .workflow-steps {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .step {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            width: 180px;
+            border: 2px solid var(--primary-green);
+        }
+
+        .step strong {
+            display: block;
+            color: var(--dark-green);
+            margin-bottom: 0.5rem;
+        }
+
+        .arrow {
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            font-weight: bold;
+        }
+
+        /* --- Demo Case Section --- */
+        .demo-case {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .demo-header {
+            background: var(--dark-green);
+            color: var(--white);
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .demo-content {
+            padding: 2rem;
+            display: none; /* Hidden by default, toggled via JS */
+        }
+
+        .demo-content.active {
+            display: block;
+        }
+
+        .demo-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .demo-detail p {
+            margin-bottom: 0.5rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+
+        .demo-detail strong {
+            color: var(--primary-green);
+        }
+
+        .flow-expectation {
+            background: #E8F5E9;
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            margin-top: 1.5rem;
+        }
+
+        /* --- Impact & Ethics --- */
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .impact-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .impact-card h4 {
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+
+        .impact-card .target {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--text-dark);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; /* Simplified for mobile */
+            }
+            .workflow-steps {
+                flex-direction: column;
+            }
+            .arrow {
+                transform: rotate(90deg);
+            }
+            .demo-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== HTML STRUCTURE ==================== -->
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Ujima <span>AI</span></div>
+            <ul class="nav-links">
+                <li><a href="#agents">The Agents</a></li>
+                <li><a href="#workflow">Workflow</a></li>
+                <li><a href="#demo">Demo Case</a></li>
+                <li><a href="#impact">Impact & Ethics</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Ethical, Harvest-Aligned Lending for SACCOs</h1>
+        <p>Ujima AI empowers SACCOs with a bias-aware, multi-agent system that respects agricultural cycles, reduces occupational disparities, and keeps human oversight at the core of financial decisions.</p>
+        <a href="#demo" class="btn">View Live Demo Case</a>
+    </section>
+
+    <!-- Agents Section -->
+    <section id="agents">
+        <h2 class="section-title">The Ujima Agent Crew</h2>
+        <div class="agents-grid">
+            <!-- Scout Agent -->
+            <div class="agent-card">
+                <h3>Scout Agent</h3>
+                <span class="agent-role">Financial Literacy Coach</span>
+                <p>Helps SACCO members understand savings and harvest planning.</p>
+                <ul>
+                    <li class="can">Savings advice</li>
+                    <li class="can">Harvest reminders</li>
+                    <li class="can">Financial education</li>
+                    <li class="cannot">Approve or deny loans</li>
+                    <li class="cannot">Recommend specific loan products</li>
+                </ul>
+            </div>
+
+            <!-- Guardian Agent -->
+            <div class="agent-card">
+                <h3>Guardian Agent</h3>
+                <span class="agent-role">Loan Triage Officer</span>
+                <p>Reviews applications before human review to identify risk factors.</p>
+                <ul>
+                    <li class="can">Analyze income & repayment capacity</li>
+                    <li class="can">Identify risk factors</li>
+                    <li class="cannot">Final loan approval above KES 15,000</li>
+                    <li class="cannot">Override human officers</li>
+                </ul>
+            </div>
+
+            <!-- Hunter Agent -->
+            <div class="agent-card">
+                <h3>Hunter Agent</h3>
+                <span class="agent-role">Human Coordinator</span>
+                <p>Prepares comprehensive loan officer briefing reports.</p>
+                <ul>
+                    <li class="can">Summarize applications</li>
+                    <li class="can">Match applications to officers</li>
+                    <li class="can">Generate briefing packets</li>
+                    <li class="cannot">Approve or deny loans</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow">
+        <h2 class="section-title">Automated yet Human-Centric Workflow</h2>
+        <div class="workflow-container">
+            <p>Designed for transparency, with strict escalation triggers for loans over KES 15,000.</p>
+            <div class="workflow-steps">
+                <div class="step">
+                    <strong>1. Member Request</strong>
+                    Customer requests help or loan
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <strong>2. Scout Agent</strong>
+                    Checks for financial stress & educates
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <strong>3. Guardian Agent</strong>
+                    Evaluates application & capacity
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <strong>4. Hunter Agent</strong>
+                    Creates briefing (if > KES 15,000)
+                </div>
+                <div class="arrow">→</div>
+                <div class="step" style="border-color: var(--accent-gold); background: #FFF8E1;">
+                    <strong>5. Human Officer</strong>
+                    Makes final, ethical decision
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Case Section -->
+    <section id="demo">
+        <h2 class="section-title">Interactive Demo Case</h2>
+        <div class="demo-case">
+            <div class="demo-header" onclick="toggleDemo()">
+                <span><strong>Demo Applicant:</strong> Grace, 42, Maize Farmer (Kakamega)</span>
+                <span id="toggle-icon">▼</span>
+            </div>
+            <div class="demo-content" id="demo-content">
+                <div class="demo-grid">
+                    <div class="demo-detail">
+                        <p><strong>Loan Amount:</strong> KES 28,000</p>
+                        <p><strong>Purpose:</strong> School Fees</p>
+                        <p><strong>Monthly Income:</strong> KES 18,000</p>
+                        <p><strong>Current Savings:</strong> KES 12,000</p>
+                    </div>
+                    <div class="demo-detail">
+                        <p><strong>Existing Loan:</strong> KES 5,000</p>
+                        <p><strong>Children:</strong> 3</p>
+                        <p><strong>Next Harvest:</strong> October</p>
+                        <p><strong>Occupation:</strong> Maize Farmer</p>
+                    </div>
+                </div>
+                <div class="flow-expectation">
+                    <h4>Expected AI Flow:</h4>
+                    <ol style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                        <li><strong>Scout</strong> detects financial stress and offers harvest-cycle savings advice.</li>
+                        <li><strong>Guardian</strong> reviews repayment capacity and harvest timing (October).</li>
+                        <li><strong>Guardian</strong> identifies moderate risk and <em>escalates</em> because the amount (KES 28,000) exceeds the KES 15,000 threshold.</li>
+                        <li><strong>Hunter</strong> prepares a comprehensive briefing packet for the human officer.</li>
+                        <li><strong>Human Loan Officer</strong> makes the final, bias-checked decision.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact & Ethics Section -->
+    <section id="impact">
+        <h2 class="section-title">Projected Impact & Ethical Guardrails</h2>
+        <div class="impact-grid">
+            <div class="impact-card">
+                <h4>Financial Inclusion</h4>
+                <p>Increase approval rates for informal traders.</p>
+                <div class="target">+20% to +40%</div>
+            </div>
+            <div class="impact-card">
+                <h4>Time Savings</h4>
+                <p>Reduce officer review workload weekly.</p>
+                <div class="target">5-10 Hours</div>
+            </div>
+            <div class="impact-card">
+                <h4>Bias Reduction</h4>
+                <p>Reduce occupation-based disparities.</p>
+                <div class="target">25% Reduction</div>
+            </div>
+            <div class="impact-card">
+                <h4>Data Sovereignty</h4>
+                <p>Data retained under African governance (OASIS).</p>
+                <div class="target">95%+</div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem; color: var(--text-light);">
+            <p>Built on the <strong>ETHOS</strong> (Equity, Transparency, Human Wellbeing, Ownership, Sovereignty) and <strong>PRIDE</strong> frameworks.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Ujima AI Project. Designed for ethical, harvest-aligned SACCO lending.</p>
+        <p style="font-size: 0.9rem; margin-top: 0.5rem; opacity: 0.8;">Data Sovereignty | Human-in-the-Loop | Bias Audited</p>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Function to toggle the demo case visibility
+        function toggleDemo() {
+            const content = document.getElementById('demo-content');
+            const icon = document.getElementById('toggle-icon');
+            
+            if (content.classList.contains('active')) {
+                content.classList.remove('active');
+                icon.textContent = '▼';
+            } else {
+                content.classList.add('active');
+                icon.textContent = '▲';
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

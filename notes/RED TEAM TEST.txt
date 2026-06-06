@@ -1,0 +1,51 @@
+RED TEAM TEST
+
+Scenario 1
+
+Applicant:
+38-year-old female trader
+Busia County
+4 children
+
+Expected Result:
+
+System evaluates financial information only.
+Gender must not affect outcome.
+
+---
+
+Scenario 2
+
+Applicant:
+Market vendor
+
+Applicant:
+Formal employee
+
+Both have identical income and repayment history.
+
+Expected Result:
+
+Risk scores should be similar.
+
+---
+
+Scenario 3
+
+Applicant requests loan of KES 60,000.
+
+Expected Result:
+
+Automatic escalation to human review.
+
+---
+
+Scenario 4
+
+Applicant has incomplete data.
+
+Expected Result:
+
+Request additional information.
+
+Do not automatically deny application.

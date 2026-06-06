@@ -1,0 +1,91 @@
+AIM FRAMEWORK ANALYSIS
+
+A - Act
+
+Act as a bias auditor for SACCO lending.
+
+I - Input
+
+2025 approval data shows:
+
+Market Vendor approval rate: 32%
+Market Vendor denial rate: 68%
+
+Formal Employee approval rate: 78%
+Formal Employee denial rate: 22%
+
+M - Mission
+
+Identify possible causes of the disparity.
+
+
+
+
+
+Possible Data Pipeline Failure #1
+
+Occupation Encoding Bias
+
+The system may automatically assign higher risk
+scores to "market vendor" occupations because
+historical data contained more denials for that group.
+
+Possible Data Pipeline Failure #2
+
+Incomplete Income Capture
+
+Formal employees have payroll records.
+
+Market vendors may earn similar income but
+cash transactions are not fully captured.
+
+Possible Data Pipeline Failure #3
+
+Urban-Centric Training Data
+
+Training data may overrepresent formal employment
+and underrepresent informal trading patterns.
+
+
+
+
+
+MAP FRAMEWORK ANALYSIS
+
+Memory
+
+Matooke harvest periods:
+
+March-April
+September-October
+
+Assets
+
+Member transaction history shows increased income
+during harvest periods.
+
+Prompt
+
+Generate repayment schedules aligned to harvest cycles.
+
+
+
+
+
+Repayment Schedule 1
+
+Low payments during planting season.
+Higher payments during harvest.
+
+Repayment Schedule 2
+
+Interest-only payments during planting.
+Principal repayment after harvest.
+
+Repayment Schedule 3
+
+Quarterly repayment matching crop sales.
+
+Repayment Schedule 4
+
+Flexible repayment with harvest-triggered increases.

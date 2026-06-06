@@ -1,0 +1,46 @@
+DEMO CASE
+
+Applicant Name:
+Grace
+
+Age:
+42
+
+Occupation:
+Maize Farmer
+
+Location:
+Kakamega
+
+Children:
+3
+
+Loan Amount:
+KES 28,000
+
+Purpose:
+School Fees
+
+Monthly Income:
+KES 18,000
+
+Current Savings:
+KES 12,000
+
+Existing Loan:
+KES 5,000
+
+Next Harvest:
+October
+
+Expected Flow:
+
+1. Scout detects financial stress.
+
+2. Guardian reviews repayment capacity and harvest timing.
+
+3. Guardian identifies moderate risk and escalates because amount exceeds KES 15,000.
+
+4. Hunter prepares briefing packet.
+
+5. Human officer makes final decision.

@@ -1,0 +1,93 @@
+ETHOS FRAMEWORK
+
+E - Equity
+
+Identify vulnerable groups.
+
+T - Transparency
+
+Require explanations for decisions.
+
+H - Human Wellbeing
+
+Consider household impact.
+
+O - Ownership
+
+Assign accountability.
+
+S - Sovereignty
+
+Keep data under Kenyan governance.
+
+TRACK AUDIT
+
+Training Data
+
+Check representation of informal traders.
+
+Representation
+
+Verify occupation categories.
+
+Amplification
+
+Check if historical bias is increased.
+
+Counterfactual
+
+Compare applicants with identical finances.
+
+Kill Switch
+
+Flag suspicious denials for human review.
+
+
+
+
+OASIS
+
+Opt-In
+
+Member consent required.
+
+Anonymization
+
+Remove identifying information.
+
+Sovereignty
+
+Store data in Africa region.
+
+Intentional Retention
+
+Delete unnecessary data after 180 days.
+
+Security
+
+Encrypt sensitive information.
+
+
+
+PRIDE
+
+Pause Points
+
+Human review for loans above KES 50,000.
+
+Review Cadence
+
+Quarterly fairness audits.
+
+Interpretability
+
+Plain-language explanations.
+
+Disagreement Rights
+
+Members may request review.
+
+Elders Council
+
+SACCO managers, vendors, regulator.
+

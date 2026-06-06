@@ -1,0 +1,44 @@
+MAP FRAMEWORK ANALYSIS
+
+M - MEMORY
+
+Matooke harvest cycles:
+- March-April
+- September-October
+
+Maize harvest cycles:
+- July-August
+- November-December
+
+
+A - ASSETS
+
+Available Data Assets:
+
+1. Member transaction history
+2. Savings history
+3. Previous loan repayments
+4. Harvest calendar
+5. SACCO member profile
+
+P - PROMPT
+
+Generate repayment schedules aligned with agricultural income cycles.
+
+Repayment Schedule 1
+
+Low payments during planting season.
+Higher payments during harvest season.
+
+Repayment Schedule 2
+
+Interest-only payments during planting season.
+Full repayments after harvest.
+
+Repayment Schedule 3
+
+Quarterly repayments aligned to crop sales.
+
+Repayment Schedule 4
+
+Flexible repayments based on actual harvest income.

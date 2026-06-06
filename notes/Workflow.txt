@@ -1,0 +1,33 @@
+Customer requests help
+
+↓
+
+Scout Agent
+
+Checks for financial stress
+
+↓
+
+Guardian Agent
+
+Evaluates application
+
+↓
+
+If loan <= 15,000
+Continue screening
+
+If loan > 15,000
+Send to Hunter
+
+↓
+
+Hunter Agent
+
+Creates briefing
+
+↓
+
+Human Loan Officer
+
+Makes final decision

@@ -1,0 +1,48 @@
+OCEAN VERIFICATION
+
+Claim 1
+
+"Market vendors are higher risk borrowers."
+
+Verification Status:
+NOT VERIFIED
+
+Reason:
+Approval rates alone do not prove risk.
+Repayment performance data is required.
+
+Claim 2
+
+"Harvest-cycle repayment plans reduce defaults."
+
+Verification Status:
+PARTIALLY VERIFIED
+
+Reason:
+Agricultural income is seasonal.
+Historical repayment data should be checked.
+
+Claim 3
+
+"Formal employees are safer borrowers."
+
+Verification Status:
+NOT VERIFIED
+
+Reason:
+Employment type alone does not determine repayment ability.
+
+Hallucination Found #1
+
+AI assumed all market vendors have unstable income.
+
+Correction:
+Income stability varies by individual. 
+
+
+Hallucination Found #2
+
+AI assumed harvest dates are identical across regions.
+
+Correction:
+Harvest periods differ by crop and location.

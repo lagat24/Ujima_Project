@@ -1,0 +1,37 @@
+CREWAI BUILD CHECKLIST
+
+Scout Agent Created
+[ ]
+
+Guardian Agent Created
+[ ]
+
+Hunter Agent Created
+[ ]
+
+Scout Task Created
+[ ]
+
+Guardian Task Created
+[ ]
+
+Hunter Task Created
+[ ]
+
+Handoffs Configured
+[ ]
+
+Escalation Rules Configured
+[ ]
+
+Demo Case Tested
+[ ]
+
+Red Team Test Executed
+[ ]
+
+Human Review Path Verified
+[ ]
+
+Prototype Ready
+[ ]

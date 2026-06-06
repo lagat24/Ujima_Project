@@ -1,0 +1,83 @@
+HORIZON SCAN
+
+H - Historical Harm
+
+Risk:
+The system may reproduce historical exclusion of informal traders and women-owned businesses.
+
+Mitigation:
+Conduct quarterly fairness audits using TRACK.
+
+---
+
+O - Opportunity Cost
+
+Risk:
+Members may become dependent on AI recommendations and engage less with SACCO officers.
+
+Mitigation:
+Require human review for significant financial decisions.
+
+---
+
+R - Ripple Effects
+
+Potential Positive Effects:
+
+* Improved financial literacy
+* Increased access to loans
+* Faster application processing
+
+Potential Negative Effects:
+
+* Overreliance on automation
+* Reduced personal interaction
+
+---
+
+I - Intergenerational Impact
+
+Positive:
+
+* Improved school fee financing
+* Increased household stability
+* Better long-term savings habits
+
+---
+
+Z - Zero-Sum Analysis
+
+Beneficiaries:
+
+* SACCO members
+* Loan officers
+* SACCO management
+
+Potentially Disadvantaged:
+
+* Members excluded by poor data quality
+
+Mitigation:
+
+* Human appeals process
+* Regular bias audits
+
+---
+
+O - Open Futures
+
+Requirement:
+
+Members must retain freedom to accept or reject AI recommendations.
+
+Human decision-making remains available at all times.
+
+---
+
+N - Non-Human Impact
+
+Considerations:
+
+* Energy consumption of cloud infrastructure
+* Sustainable hosting practices
+* Efficient use of compute resources
